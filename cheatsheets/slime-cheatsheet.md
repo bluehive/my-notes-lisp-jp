@@ -40,7 +40,7 @@ tags:
 | 式をミニバッファから入力して評価する | `C-c C-e` | `slime-interactive-eval` | SLIME |
 | 現在のトップレベルフォームをコンパイルする | `C-c C-c` | `slime-compile-defun` | SLIME |
 | 現在のトップレベルフォームを評価する | `C-M-x` | `slime-eval-defun` | SLIME |
-| バッファ全体をコンパイルしてロードする | `C-c C-k` | `slime-compile-and-load-file` | SLIME |
+| バッファのファイルをコンパイルしてロードする（未保存なら保存を促す） | `C-c C-k` | `slime-compile-and-load-file` | SLIME |
 | ファイルをロードする | `C-c C-l` | `slime-load-file` | SLIME |
 | リージョンを評価する | `C-c C-r` | `slime-eval-region` | SLIME |
 | 直前の式を pretty-print して評価する | `C-c C-p` | `slime-pprint-eval-last-expression` | SLIME |
@@ -66,7 +66,7 @@ tags:
 | シンボルの説明を見る | `C-c C-d d` | `slime-describe-symbol` | SLIME |
 | 関数の説明を見る | `C-c C-d f` | `slime-describe-function` | SLIME |
 | ドキュメントを引く | `C-c C-d h` | `slime-documentation-lookup` | SLIME |
-| 引数の一覧を表示する | `SPC` | `slime-space` | SLIME |
+| スペースを挿入し、引数の一覧を表示する | `SPC` | `slime-space` | SLIME |
 
 注記: `C-c C-d h` は既定で HyperSpec の参照（`hyperspec-lookup`）を呼びます。ブラウザを開くため、オフラインでは使えません。
 
@@ -112,4 +112,4 @@ tags:
 
 - 評価結果は Common Lisp の標準どおり `*`（直近）、`**`、`***` で参照できます。
 - 複数値は `/`（直近）、`//`、`///` に保存されます。
-- `,` のあとに `help` と入力すると、ショートカットの一覧を表示します（`slime-fancy` を有効にしている場合）。
+- `,` の割り当ては `slime-repl.el` の REPL 用キーマップにあります。`slime-fancy` には `slime-repl` が含まれます。`,` のあとに `help` と入力するとショートカットの一覧を表示しますが、`slime-repl` 単体で同じ動作になるかは未確認です。

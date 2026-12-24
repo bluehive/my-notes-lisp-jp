@@ -17,6 +17,7 @@
 
 ;;; 3. 文字列処理
 (defun join-with (sep words)
+  "WORDS を SEP でつないだ文字列を返す。WORDS が空なら空文字列。"
   (if (null words)
       ""
       (reduce (lambda (a b) (concatenate 'string a sep b)) words)))
@@ -28,6 +29,7 @@
 (defun make-user (name age)
   (list :name name :age age))
 
+;;; 前提: :age のキーが存在し、その値が数値であること
 (defun birthday (user)
   (incf (getf user :age)))
 
