@@ -22,7 +22,7 @@ status: draft
 | `numberp` | 数値全般（整数・有理数・浮動小数・複素数） |
 | `stringp` | 文字列 |
 | `symbolp` | シンボル |
-| `consp` | コンスセル（空でないリスト） |
+| `consp` | コンスセル（空でないリストやドット対） |
 | `listp` | リスト（`NIL` を含む） |
 | `null` | `NIL` |
 | `characterp` | 文字 |

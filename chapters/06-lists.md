@@ -36,7 +36,7 @@ status: draft
 (car (cdr '(1 2 3)))    ; => 2
 ```
 
-リストの終端は `NIL` なので、`cdr` をたどって `NIL` になったときが最後です。
+真のリスト（proper list）では、`cdr` をたどって `NIL` になったときが最後です。`(1 . 2)` のように `NIL` で終わらないものはドット対で、コンスセルではあるが真のリストではありません。
 
 > **補足** `car` と `cdr` を組み合わせた `cadr`、`cddr`、`caddr` なども標準にあります。`(cadr x)` は `(car (cdr x))` の意味です。読みにくくなるので、2 段までを目安に使います。
 
@@ -53,7 +53,7 @@ status: draft
 | `nthcdr` | N 個先の `cdr` を返す | `(nthcdr 1 '(a b c))` → `(B C)` |
 | `last` | 最後のコンスセルを返す | `(last '(1 2 3))` → `(3)` |
 | `member` | 要素を含む部分リストを返す | `(member 2 '(1 2 3))` → `(2 3)` |
-| `list-length` | リストの長さ。循環を検出できる | `(list-length '(a b))` → `2` |
+| `list-length` | リストの長さ。循環リストでは `NIL` を返す | `(list-length '(a b))` → `2` |
 
 `member` は既定で `eql` を使って比べます。文字列などで探すときは `:test` を指定します。
 
@@ -87,9 +87,11 @@ status: draft
 
 ```lisp
 (let ((x (list 1 2 3)))
-  (nreverse x)
+  (setf x (nreverse x))
   x)                      ; => (3 2 1)
 ```
+
+`nreverse` が返すのは新しい先頭です。戻り値を変数に代入しないと、`x` は古い先頭を指したままになり、正しく逆順に見えません。戻り値は必ず使います。
 
 ## 6.4 連想リスト（Association List）
 
@@ -106,7 +108,7 @@ status: draft
 (assoc :dave *ages*)      ; => NIL
 ```
 
-組は `(:key . value)` のドット対でも、`(:key value)` の 2 要素リストでも構いません。`assoc` は既定で `eql` で比べるので、文字列のキーには `:test #'equal` を付けます。
+組は `(:key . value)` のドット対でも、`(:key value)` の 2 要素リストでも構いません。`assoc` はどちらも探せますが、値の取り出し方が違います。ドット対なら `(cdr pair)`、2 要素リストなら `(cadr pair)` です。`assoc` は既定で `eql` で比べるので、文字列のキーには `:test #'equal` を付けます。
 
 ```lisp
 (assoc "b" '(("a" . 1) ("b" . 2)) :test #'equal)   ; => ("b" . 2)

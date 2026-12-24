@@ -27,7 +27,7 @@ Common Lisp を日本語で学ぶための独立した解説・学習ノート�
 | 11 | [chapters/11-repl-driven-development.md](chapters/11-repl-driven-development.md) | REPL 駆動開発の進め方と評価コマンドの違い | 公開 |
 | 12 | [chapters/12-live-programming.md](chapters/12-live-programming.md) | 実行中の関数とデータを変更するライブプログラミング | 公開 |
 
-第 2 章から第 9 章はドラフト版です。内容の確認とレビューを経て更新します。
+第 2 章から第 9 章はドラフト版です。内容の確認とレビューを経て更新します。ドラフト章のコード例は本文中にだけ置いてあり、`examples/` と `tests/` への分離はまだ行っていません。
 
 ## チートシート
 
