@@ -1,0 +1,29 @@
+# Lisp の生成物
+*.fasl
+*.o
+*.so
+*.core
+sbcl.core
+
+# 一時ファイル
+*~
+*.swp
+*.swo
+.#*
+\#*#
+*.tmp
+.cache/
+__pycache__/
+
+# エディタ・OS
+.DS_Store
+Thumbs.db
+
+# 秘密情報（コミットしない）
+.env
+.env.*
+*.key
+*.pem
+*.token
+*secret*
+credentials*

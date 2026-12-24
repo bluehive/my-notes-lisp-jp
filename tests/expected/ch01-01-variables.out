@@ -1,0 +1,4 @@
+defvar first: 15
+defvar second: 15
+defparameter: 20
+defconstant: 100

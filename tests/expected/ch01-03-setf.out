@@ -1,0 +1,5 @@
+before: 1
+setf-return: 10
+after: 10
+vector: #(1 20 3)
+plist: (:A 1 :B 99)

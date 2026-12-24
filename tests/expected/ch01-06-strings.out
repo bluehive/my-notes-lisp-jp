@@ -1,0 +1,9 @@
+length: 3
+char: #\a
+subseq: "bcd"
+concat: "foobar"
+string=: T
+string= case: NIL
+string-equal: T
+upcase: "ABC"
+search: 2

@@ -1,0 +1,10 @@
+big: 121932631112635269
+ratio: 1/3
+float: 0.33333334
+add: 6
+reciprocal: 1/4
+floor: 3
+mod: 2
+rem: -1
+expt: 1267650600228229401496703205376
+numeric=: T
