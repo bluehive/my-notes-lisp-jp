@@ -34,3 +34,14 @@ tags:
 | ベクタ | vector | 添字で要素にアクセスする配列。文字列は文字のベクタ。 |
 | 高階関数 | higher-order function | 関数を引数として受け取る、または関数を返す関数。 |
 | 複数値 | multiple values | 1 つの式から複数の値を返す仕組み。`floor` などが使う。 |
+| REPL | Read-Eval-Print Loop | 読む・評価する・表示するを繰り返す対話環境。 |
+| SLIME | Superior Lisp Interaction Mode for Emacs | Emacs から Common Lisp を対話的に開発するためのモード。 |
+| SWANK | Swank | Lisp 処理系の中で動く、SLIME のサーバ側。 |
+| SLDB | SLIME Debugger | SLIME のデバッガ。エラー時に開き、Restart とバックトレースを表示する。 |
+| インスペクタ | inspector | オブジェクトの内部構造を表示・移動する画面。`C-c I` で開く。 |
+| トレース | trace | 関数の呼び出しと戻り値を表示する機能。`C-c C-t` で切り替える。 |
+| apropos | apropos | 名前の一部からシンボルを検索する機能。`C-c C-d a`。 |
+| 再定義 | redefinition | 同じ名前で関数や変数を定義し直すこと。 |
+| ライブプログラミング | live programming | 実行中のプログラムを変更しながら確かめる開発スタイル。 |
+| ASDF | Another System Definition Facility | Common Lisp のシステム定義とロードの仕組み。 |
+| ショートカット | REPL shortcut | REPL で `,` から呼ぶコマンド。`slime-fancy` に含まれる。 |

@@ -1,0 +1,4 @@
+v1: "Hello"
+call: "Hello, Lisp"
+v2: "Hello, Common Lisp!"
+call: "Hello, Common Lisp!, Lisp"

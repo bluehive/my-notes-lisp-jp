@@ -1,0 +1,6 @@
+initial: 0
+after add 3: 3
+after redefined add 4: 11
+after reset: 0
+after defvar 100: 0
+after defparameter 100: 100

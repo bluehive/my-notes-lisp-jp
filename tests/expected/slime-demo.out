@@ -1,0 +1,9 @@
+square: 49
+average: 7/2
+sum-list: 10
+keep-even: (2 4 6)
+join-with: "a, b, c"
+shout: "HELLO!"
+user: (:NAME "Alice" :AGE 31)
+greeting v1: "Hello"
+greeting v2: "Hello, Common Lisp!"

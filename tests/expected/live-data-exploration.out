@@ -1,0 +1,8 @@
+titles: ("Lisp入門" "SICP" "On Lisp")
+total: 8300
+total after update: 8500
+count: 4
+total after push: 10000
+inventory SICP: 1
+inventory SICP after incf: 2
+inventory missing: NIL

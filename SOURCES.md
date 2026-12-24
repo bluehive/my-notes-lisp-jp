@@ -9,6 +9,10 @@
 | lisp-notes | ashok-khanna | GitHub リポジトリ | LICENSE ファイルなし。PDF に「educational purposes only / fair use」の記載のみ | 章立てと話題の参考にとどめ、文章・コードは不使用 |
 | Common Lisp HyperSpec | Kent M. Pitman (ed.) / LispWorks Ltd. | Web / 同梱資料 | Copyright 1996-2005 LispWorks Ltd. 完全かつ未改変のコピーのみ許可。改変・部分コピー・派生は不許可 | 仕様の事実確認のみ。引用・転載はしない |
 | SBCL User Manual | SBCL 開発者 | Web | 未確認 | 実行環境の確認 |
+| SLIME（`slime.el`、`contrib/slime-repl.el`） | SLIME 開発者 | GitHub リポジトリ | GNU GPL v2 以降（ソースのヘッダで確認） | キーバインドとコマンド名の確認のみ。コードは不使用 |
+| SLIME User Manual | SLIME 開発者 | Web | 未確認 | 操作の確認 |
+| GNU Emacs Manual | Free Software Foundation | Web | 未確認 | Emacs 標準キーの確認 |
+| SLY | João Távora ほか | GitHub リポジトリ | 未確認 | SLIME との違いの確認 |
 
 ## 原著 `ashok-khanna/lisp-notes` の構成
 

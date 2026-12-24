@@ -15,14 +15,26 @@ Common Lisp を日本語で学ぶための独立した解説・学習ノート�
 | 章 | ファイル | 内容 |
 | --- | --- | --- |
 | 01 | [chapters/01-basics.md](chapters/01-basics.md) | 変数と定数、関数定義、代入と SETF、入出力、数値、文字列 |
+| 10 | [chapters/10-emacs-and-slime.md](chapters/10-emacs-and-slime.md) | Emacs と SLIME の仕組み、基本操作 |
+| 11 | [chapters/11-repl-driven-development.md](chapters/11-repl-driven-development.md) | REPL 駆動開発の進め方と評価コマンドの違い |
+| 12 | [chapters/12-live-programming.md](chapters/12-live-programming.md) | 実行中の関数とデータを変更するライブプログラミング |
 
-章は今後追加します（論理と等価性、反復、ローカル変数、関数の応用、リスト、シーケンス、データ構造、その他）。
+第 2 章から第 9 章は今後追加します（論理と等価性、反復、ローカル変数、関数の応用、リスト、シーケンス、データ構造、その他）。
+
+## チートシート
+
+| ファイル | 内容 |
+| --- | --- |
+| [cheatsheets/emacs-basics.md](cheatsheets/emacs-basics.md) | Emacs 標準の基本キー操作 |
+| [cheatsheets/slime-cheatsheet.md](cheatsheets/slime-cheatsheet.md) | SLIME の操作を目的別にまとめた一覧 |
+| [cheatsheets/repl-workflow.md](cheatsheets/repl-workflow.md) | REPL 開発の手順と評価コマンドの使い分け |
 
 ## 構成
 
 | パス | 内容 |
 | --- | --- |
 | `chapters/` | 章ごとの解説 |
+| `cheatsheets/` | キー操作と手順の一覧 |
 | `examples/` | 章に対応する実行可能なサンプルコード |
 | `tests/` | サンプルの実行結果を照合するテスト |
 | `glossary.md` | 用語集（日英対訳） |
@@ -32,7 +44,7 @@ Common Lisp を日本語で学ぶための独立した解説・学習ノート�
 
 ## 動かし方
 
-SBCL（動作確認は 2.2.9）を前提にしています。
+SBCL（動作確認は 2.2.9）を前提にしています。Emacs と SLIME の章は Emacs 29.3 と SLIME 2.32 のキーマップで確認しました。
 
 ```bash
 sbcl --script examples/ch01-01-variables.lisp
