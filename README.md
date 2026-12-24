@@ -12,14 +12,22 @@ Common Lisp を日本語で学ぶための独立した解説・学習ノート�
 
 ## 章一覧
 
-| 章 | ファイル | 内容 |
-| --- | --- | --- |
-| 01 | [chapters/01-basics.md](chapters/01-basics.md) | 変数と定数、関数定義、代入と SETF、入出力、数値、文字列 |
-| 10 | [chapters/10-emacs-and-slime.md](chapters/10-emacs-and-slime.md) | Emacs と SLIME の仕組み、基本操作 |
-| 11 | [chapters/11-repl-driven-development.md](chapters/11-repl-driven-development.md) | REPL 駆動開発の進め方と評価コマンドの違い |
-| 12 | [chapters/12-live-programming.md](chapters/12-live-programming.md) | 実行中の関数とデータを変更するライブプログラミング |
+| 章 | ファイル | 内容 | 状態 |
+| --- | --- | --- | --- |
+| 01 | [chapters/01-basics.md](chapters/01-basics.md) | 変数と定数、関数定義、代入と SETF、入出力、数値、文字列 | 公開 |
+| 02 | [chapters/02-logic-and-equality.md](chapters/02-logic-and-equality.md) | 型判定、NIL と T、AND と OR、等価性、BLOCK と PROGN、条件分岐 | ドラフト |
+| 03 | [chapters/03-looping.md](chapters/03-looping.md) | DOLIST、DOTIMES、DO、LOOP | ドラフト |
+| 04 | [chapters/04-local-variables-and-functions.md](chapters/04-local-variables-and-functions.md) | LET と LET*、LABELS、スコープと束縛 | ドラフト |
+| 05 | [chapters/05-functions.md](chapters/05-functions.md) | LAMBDA、関数の引数、Multiple Values、APPLY と FUNCALL、高階関数 | ドラフト |
+| 06 | [chapters/06-lists.md](chapters/06-lists.md) | CONS、CAR、CDR、リスト操作、PUSH と POP、連想リスト | ドラフト |
+| 07 | [chapters/07-sequences.md](chapters/07-sequences.md) | 配列、シーケンス操作、キーワード引数 | ドラフト |
+| 08 | [chapters/08-data-structures.md](chapters/08-data-structures.md) | ハッシュテーブル、構造体、CLOS | ドラフト |
+| 09 | [chapters/09-other.md](chapters/09-other.md) | ファイル入出力、パッケージ、その他の実用的な機能 | ドラフト |
+| 10 | [chapters/10-emacs-and-slime.md](chapters/10-emacs-and-slime.md) | Emacs と SLIME の仕組み、基本操作 | 公開 |
+| 11 | [chapters/11-repl-driven-development.md](chapters/11-repl-driven-development.md) | REPL 駆動開発の進め方と評価コマンドの違い | 公開 |
+| 12 | [chapters/12-live-programming.md](chapters/12-live-programming.md) | 実行中の関数とデータを変更するライブプログラミング | 公開 |
 
-第 2 章から第 9 章は今後追加します（論理と等価性、反復、ローカル変数、関数の応用、リスト、シーケンス、データ構造、その他）。
+第 2 章から第 9 章はドラフト版です。内容の確認とレビューを経て更新します。
 
 ## チートシート
 

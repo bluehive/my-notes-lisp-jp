@@ -46,3 +46,15 @@ tags:
 | ライブプログラミング | live programming | 実行中のプログラムを変更しながら確かめる開発スタイル。 |
 | ASDF | Another System Definition Facility | Common Lisp のシステム定義とロードの仕組み。 |
 | ショートカット | REPL shortcut | REPL で `,` から呼ぶコマンド。`slime-fancy` に含まれる。 |
+| 束縛 | binding | 名前と値の対応。`let` や関数の引数で作られる。 |
+| レキシカルスコープ | lexical scope | コードの見た目で有効範囲が決まるスコープ。 |
+| ダイナミックスコープ | dynamic scope | 呼び出し時の束縛に従うスコープ。特殊変数で使われる。 |
+| ドット対 | dotted pair | `(a . b)` の形のコンスセル。 |
+| 連想リスト | association list (alist) | キーと値の組を並べたリスト。`assoc` で引く。 |
+| ハッシュテーブル | hash table | キーから値をすばやく引く表。`gethash` で引く。 |
+| 構造体 | structure | `defstruct` で定義する、名前付きスロットを持つ型。 |
+| CLOS | Common Lisp Object System | Common Lisp のオブジェクトシステム。 |
+| クラス | class | `defclass` で定義する型。`make-instance` でインスタンスを作る。 |
+| 総称関数 | generic function | 複数のメソッドをまとめる関数。`defgeneric` で定義する。 |
+| メソッド | method | 総称関数に、クラスごとに定義する実装。`defmethod` で書く。 |
+| ストリーム | stream | 文字やデータの入出力の窓口。ファイルや標準出力。 |
