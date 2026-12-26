@@ -1,0 +1,11 @@
+if true: :YES
+if false: :NO
+yes
+when: NIL
+unless: :OK
+cond -1: :NEGATIVE
+cond 0: :ZERO
+cond 5: :POSITIVE
+case 2: :TWO
+string= branch: :B
+typecase: :STRING

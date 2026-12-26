@@ -1,0 +1,7 @@
+eq nil '(): T
+listp nil: T
+if 0: :TRUE
+if empty-string: :TRUE
+if nil: :FALSE
+not nil: T
+not 0: NIL

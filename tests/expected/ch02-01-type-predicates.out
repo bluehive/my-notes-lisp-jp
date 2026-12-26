@@ -1,0 +1,11 @@
+integerp 3: T
+integerp "3": NIL
+numberp 3/2: T
+stringp "abc": T
+consp '(1 2): T
+consp nil: NIL
+null nil: T
+listp nil: T
+typep 3 integer: T
+typep 3.0 integer: NIL
+typep "abc" string-or-symbol: T

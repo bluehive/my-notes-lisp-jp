@@ -1,0 +1,8 @@
+and: T
+and 1 2 3: 3
+and 1 nil 3: NIL
+or: NIL
+or nil 2 3: 2
+or nil nil: NIL
+and short-circuit: NIL n=0
+or short-circuit: 5 n=0

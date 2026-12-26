@@ -1,0 +1,14 @@
+eq 'a 'a: T
+eq (list 1) (list 1): NIL
+eq nil '(): T
+eql 1 1: T
+eql 1 1.0: NIL
+eql #\a #\a: T
+eql #\a #\A: NIL
+equal (list 1 2) (list 1 2): T
+equal "abc" "ABC": NIL
+equal vectors: NIL
+equalp "abc" "ABC": T
+equalp 1 1.0: T
+equalp vectors: T
+equalp #\a #\A: T
