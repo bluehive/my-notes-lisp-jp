@@ -15,6 +15,11 @@
 - 動作は SBCL で確認する（`bash tests/run-tests.sh`）。
 - 標準にないライブラリに依存する例は、依存先と導入方法を明記する。
 
+## Wiki プレテキスト
+
+- `wiki/*.md` は生成物なので直接編集しない。本文は `chapters/`、問い・暗唱・確認は `tools/build-wiki-pretext.py` を直す。
+- 章を変更したら `python3 tools/build-wiki-pretext.py` で再生成し、差分も同じコミットに含める。
+
 ## コミット
 
 - 1 コミット 1 目的にする。
