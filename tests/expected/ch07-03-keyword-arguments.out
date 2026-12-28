@@ -1,0 +1,4 @@
+greet: "Hello, Lisp!" "Hi, Lisp!"
+remove-count: (1 3 2)
+find-if: 4
+sort-strings: ("a" "b" "c")

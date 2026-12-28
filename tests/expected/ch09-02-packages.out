@@ -1,0 +1,3 @@
+hello: "hello, world"
+find-package: T
+symbol-package: "MY-APP"

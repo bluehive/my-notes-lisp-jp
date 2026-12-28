@@ -1,0 +1,4 @@
+eq: T NIL T
+eql: T NIL T NIL
+equal: T NIL NIL
+equalp: T T T T

@@ -1,0 +1,3 @@
+and: T 3 NIL
+or: NIL 2 NIL
+not: T NIL

@@ -1,0 +1,5 @@
+mapcar: (2 3 4) (10 40 90)
+remove-if-not: (2 4 6)
+reduce: 10
+sort: (1 2 3)
+some-every: T T

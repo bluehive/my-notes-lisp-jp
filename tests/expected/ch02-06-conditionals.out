@@ -1,0 +1,6 @@
+if: :YES :NO
+when: NIL
+unless: :OK
+cond: :NEGATIVE :ZERO :POSITIVE
+case: :TWO
+typecase: :STRING

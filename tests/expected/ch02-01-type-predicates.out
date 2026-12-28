@@ -1,0 +1,9 @@
+integerp: T NIL
+numberp: T
+stringp: T
+consp: T NIL
+null: T
+typep: T NIL T
+listp-nil: T
+vectorp-string: T
+functionp: NIL T

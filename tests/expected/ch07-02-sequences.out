@@ -1,0 +1,8 @@
+subseq: "bcd" "cdef"
+position: 1 1
+count: 3 2
+remove: (1 3)
+concatenate: "foobar" (1 2 3 4)
+map: (2 3 4)
+reduce: 10
+find: 4

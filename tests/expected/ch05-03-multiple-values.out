@@ -1,0 +1,4 @@
+floor-list: (3 1)
+bind: "q=3 r=1"
+divmod: (3 2)
+nth-value: 1

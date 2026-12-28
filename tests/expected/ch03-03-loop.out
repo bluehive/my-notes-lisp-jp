@@ -1,0 +1,4 @@
+simple-loop: 3
+collect: (2 4 6)
+sum-to: 15
+sum-below: 10

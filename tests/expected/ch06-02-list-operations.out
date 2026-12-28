@@ -1,0 +1,8 @@
+list: (1 2 3)
+length: 3
+append: (1 2 3 4)
+nth: B NIL
+nthcdr: (B C)
+last: (3)
+member: (2 3) ("b")
+list-length: 2
