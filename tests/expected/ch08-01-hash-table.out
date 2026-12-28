@@ -1,0 +1,6 @@
+gethash: (3 T)
+missing: (NIL NIL)
+empty: (NIL T)
+count: 2
+remhash: T
+after-clrhash: 0

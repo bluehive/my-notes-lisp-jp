@@ -1,0 +1,6 @@
+with-output-to-string: "a=1"
+unwind-protect: T
+handler-case: "error: DIVISION-BY-ZERO"
+ignore-errors: (NIL DIVISION-BY-ZERO)
+positive: 3
+destructuring: (1 2 (3 4))

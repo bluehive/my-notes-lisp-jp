@@ -1,0 +1,3 @@
+pop: 2 stack: (1)
+reverse: (3 2 1)
+nreverse: (3 2 1)

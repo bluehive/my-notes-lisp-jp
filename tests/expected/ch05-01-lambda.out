@@ -1,0 +1,3 @@
+funcall-lambda: 49
+functionp: T T T
+no-args: :HELLO

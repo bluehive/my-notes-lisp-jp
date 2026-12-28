@@ -1,0 +1,3 @@
+assoc: (:BOB . 25) 25 NIL
+assoc-string: ("b" . 2)
+acons: ((:DAVE . 40) (:ALICE . 30) (:BOB . 25) (:CAROL . 35))

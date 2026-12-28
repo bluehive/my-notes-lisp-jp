@@ -1,0 +1,5 @@
+eq-nil: T
+listp-nil: T
+if-zero: :TRUE
+if-empty-string: :TRUE
+if-nil: :FALSE

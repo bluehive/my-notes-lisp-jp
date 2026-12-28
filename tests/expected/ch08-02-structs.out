@@ -1,0 +1,4 @@
+make: #S(POINT :X 1 :Y 2)
+pred: T
+accessor: 1
+default: #S(POINT2 :X 0 :Y 0)
