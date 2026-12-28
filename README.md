@@ -45,6 +45,8 @@ Common Lisp を日本語で学ぶための独立した解説・学習ノート�
 | `cheatsheets/` | キー操作と手順の一覧 |
 | `examples/` | 章に対応する実行可能なサンプルコード |
 | `tests/` | サンプルの実行結果を照合するテスト |
+| `wiki/` | SQ3R 構成の Wiki 掲載用プレテキスト（生成物。手順は `wiki/README.md`） |
+| `tools/build-wiki-pretext.py` | `chapters/` から `wiki/` を生成するスクリプト |
 | `glossary.md` | 用語集（日英対訳） |
 | `SOURCES.md` | 参考にした資料とライセンスの記録 |
 | `NOTICE.md` | 権利表示と出典の扱い |
