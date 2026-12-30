@@ -18,6 +18,9 @@
   (and (realp n)
        (<= 0 n 100)))
 
+(deftype percentage ()
+  '(real 0 100))
+
 (defun has-valid-id-p (x)
   (cond
     ((null x) nil)
@@ -39,6 +42,7 @@
 (defun double-all (numbers)
   (mapcar #'double-number numbers))
 
+(declaim (ftype (function (integer) boolean) even-number-p odd-number-p))
 (defun even-number-p (n)
   (cond ((zerop n) t)
         (t (odd-number-p (1- n)))))
@@ -73,11 +77,14 @@
 (assert (equal (double-all '(1 2 3)) '(2 4 6)))
 (assert (even-number-p 4))
 (assert (odd-number-p 5))
+(assert (even-number-p 0))
+(assert (not (odd-number-p 0)))
 (assert (= (my-gcd 12 18) 6))
 
 (format t "~A~%" (double-number 3.5))
 (format t "~S~%" (traffic-light-next :red))
 (format t "~A ~A~%" (percentage-p 100) (percentage-p -1))
+(format t "~A ~A~%" (typep 50 'percentage) (typep 101 'percentage))
 (format t "~A ~A~%" (has-valid-id-p nil) (has-valid-id-p 123))
 (format t "~A~%" (person-age (birthday (make-person :name "Bob" :age 30))))
 (format t "~A~%" (sum-list '(1 2 3 4)))
