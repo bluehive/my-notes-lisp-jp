@@ -1,16 +1,15 @@
 ---
 type: Chapter
 title: 論理と等価性
-description: 型判定、NIL と T、論理演算、等価性の比較、BLOCK と PROGN、条件分岐（ドラフト）
+description: 型判定、NIL と T、論理演算、等価性の比較、BLOCK と PROGN、条件分岐
 tags:
   - common-lisp
   - basics
-status: draft
 ---
 
 # 第2章 論理と等価性
 
-この章はドラフトです。値が真か偽か、2 つの値が等しいかを判定する方法と、条件で処理を分ける書き方を扱います。
+値が真か偽か、2 つの値が等しいかを判定する方法と、条件で処理を分ける書き方を扱います。
 
 コード例は `examples/` のファイルに分離してあり、実行結果は SBCL 2.2.9 で確認したものです。
 

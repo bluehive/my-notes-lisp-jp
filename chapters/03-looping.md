@@ -1,16 +1,15 @@
 ---
 type: Chapter
 title: 反復処理
-description: DOLIST、DOTIMES、DO、LOOP による繰り返し（ドラフト）
+description: DOLIST、DOTIMES、DO、LOOP による繰り返し
 tags:
   - common-lisp
   - basics
-status: draft
 ---
 
 # 第3章 反復処理
 
-この章はドラフトです。Common Lisp の繰り返しには、単純な `dolist` と `dotimes`、汎用の `do`、多機能な `loop` があります。
+Common Lisp の繰り返しには、単純な `dolist` と `dotimes`、汎用の `do`、多機能な `loop` があります。
 
 コード例は `examples/` のファイルに分離してあり、実行結果は SBCL 2.2.9 で確認したものです。
 

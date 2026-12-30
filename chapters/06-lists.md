@@ -1,16 +1,15 @@
 ---
 type: Chapter
 title: リスト
-description: コンスセル、リスト操作、PUSH と POP、連想リスト（ドラフト）
+description: コンスセル、リスト操作、PUSH と POP、連想リスト
 tags:
   - common-lisp
   - basics
-status: draft
 ---
 
 # 第6章 リスト
 
-この章はドラフトです。Common Lisp のリストは、コンスセル（cons cell）をつないだ構造です。リストの組み立て方と操作を扱います。
+Common Lisp のリストは、コンスセル（cons cell）をつないだ構造です。リストの組み立て方と操作を扱います。
 
 コード例は `examples/` のファイルに分離してあり、実行結果は SBCL 2.2.9 で確認したものです。
 
