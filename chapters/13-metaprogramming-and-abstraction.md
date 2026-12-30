@@ -21,7 +21,7 @@ tags:
 | 2. プログラムの変換 | プログラムという構造 | マクロによる展開 |
 | 3. 計算体系の設計 | 計算を記述する言語そのもの | DSL の構築 |
 
-前提として、第5章の関数と高階関数を理解していることを想定します。コード例は `examples/ch13-metaprogramming.lisp` にあります。
+前提として、第4章の `let` と `setf`、第5章の関数と高階関数を理解していることを想定します。コード例は `examples/ch13-metaprogramming.lisp` にあります。出力は SBCL（リポジトリの前提環境）での実行結果です。
 
 ## 1. 第一段階: 関数と写像
 
@@ -45,15 +45,15 @@ tags:
   `(if ,condition ,then ,else))
 
 (my-if (> x 0)
-       (print "positive")
-       (print "non-positive"))
+       (format t "positive~%")
+       (format t "non-positive~%"))
 ```
 
 マクロ展開の結果は `macroexpand-1` で確認できます。
 
 ```lisp
-(macroexpand-1 '(my-if (> x 0) (print "positive") (print "non-positive")))
-;; => (IF (> X 0) (PRINT "positive") (PRINT "non-positive"))
+(macroexpand-1 '(my-if (> x 0) (format t "positive~%") (format t "non-positive~%")))
+;; => (IF (> X 0) (FORMAT T "positive~%") (FORMAT T "non-positive~%"))
 ```
 
 `my-if` は単なる `if` の言い換えにすぎず、実用上の利点はありません。マクロの価値は、`cond` のような組み込みの制御構造や後述の DSL のように、新しい記述形式を提供するところにあります。
@@ -72,6 +72,8 @@ tags:
 ```
 
 `tmp` が利用側の変数と衝突すると、意図しない代入が起きます。これを変数捕捉 (variable capture) と呼びます。`gensym` を使わない単純なテンプレートは、捕捉を起こしうる点に注意してください。
+
+`swap!` の引数には変数などの `setf` 可能な場所を指定します。式を渡すと複数回評価されるため、副作用のある式は引数にしないでください。
 
 ### 数学的なモデル
 
@@ -111,11 +113,13 @@ tags:
 | 主な対象 | オブジェクトと振る舞い | プログラム構造 |
 | 拡張方法 | メソッドやクラス | 構文変換 |
 | 主な目的 | 振る舞いの抽象化・変更 | 記述形式の拡張 |
-| 動作する段階 | 主に実行時 | 主に評価・コンパイル前 |
+| 動作する段階 | 主に実行時 | 主にマクロ展開時（コンパイル時を含む） |
 
 これは一般的な傾向の比較です。他言語にもマクロや構文変換の仕組みは存在します。
 
 ## 6. 抽象階層
+
+冒頭の第1段階は階層1〜2、第2段階は階層3〜4、第3段階は階層5に対応します。
 
 | 階層 | 対象 | 数学的な見方 |
 | --- | --- | --- |
@@ -146,7 +150,7 @@ tags:
 
 ## 参考資料
 
-- Common Lisp HyperSpec: マクロの章
-- Practical Common Lisp: 第8章「Macros: Standard MacroLet Macros」
+- Common Lisp HyperSpec: マクロの章 <https://www.lispworks.com/documentation/HyperSpec/Front/index.htm>
+- Practical Common Lisp: 第8章「Macros」 <https://gigamonkeys.com/book/>
 
-出典の詳細は `SOURCES.md` を参照してください。
+出典の詳細は `SOURCES.md` を参照してください。本章で参照した HyperSpec と Practical Common Lisp は `SOURCES.md` に既存の出典として記録されており、本PRでの新規追記はありません。

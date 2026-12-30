@@ -1,5 +1,6 @@
 ;;;; 第13章 メタプログラミングと計算の抽象化 の例。
 ;;;; 実行: sbcl --script examples/ch13-metaprogramming.lisp
+;;;; 出力は SBCL を前提とします。マクロ展開の表示はプリティプリントを切って安定させます。
 
 (defmacro my-if (condition then else)
   `(if ,condition ,then ,else))
@@ -14,10 +15,11 @@
 (defun twice (f)
   (lambda (x) (funcall f (funcall f x))))
 
-(format t "~S~%"
-        (macroexpand-1 '(my-if (> x 0)
-                        (print "positive")
-                        (print "non-positive"))))
+(let ((*print-pretty* nil))
+  (format t "~S~%"
+          (macroexpand-1 '(my-if (> x 0)
+                          (format t "positive~%")
+                          (format t "non-positive~%")))))
 
 (let ((x 5))
   (my-if (> x 0)
