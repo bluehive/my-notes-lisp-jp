@@ -1,6 +1,4 @@
-(IF (> X 0)
-    (PRINT "positive")
-    (PRINT "non-positive"))
+(IF (> X 0) (FORMAT T "positive~%") (FORMAT T "non-positive~%"))
 positive
 2 1
 16

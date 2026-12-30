@@ -14,5 +14,6 @@
 | 10 | [10-emacs-and-slime.md](10-emacs-and-slime.md) | Emacs と SLIME の仕組み、基本操作 | 公開 |
 | 11 | [11-repl-driven-development.md](11-repl-driven-development.md) | REPL 駆動開発の進め方と評価コマンドの違い | 公開 |
 | 12 | [12-live-programming.md](12-live-programming.md) | 実行中の関数とデータを変更するライブプログラミング | 公開 |
+| 13 | [13-metaprogramming-and-abstraction.md](13-metaprogramming-and-abstraction.md) | メタプログラミングと計算の抽象化（おまけ） | 公開 |
 
 第 2〜9 章はドラフトです。コード例は `examples/` に分離し、`tests/` で SBCL 2.2.9 の実行結果と照合しています。
