@@ -102,6 +102,17 @@ tags:
        (<= 0 n 100)))
 ```
 
+`percentage` 型は `typep` や `check-type` でも使えます。
+
+```lisp
+(typep 50 'percentage) ; => T
+(typep 101 'percentage) ; => NIL
+
+(defun validate-percentage (n)
+  (check-type n percentage)
+  n)
+```
+
 | 範囲 | Common Lisp の式 |
 | --- | --- |
 | [0, 100] | `(and (realp n) (<= 0 n 100))` |
@@ -166,9 +177,10 @@ Valid-ID は NIL（ID が存在しない）または整数です。
 
 ### 3.3 相互再帰: 偶数と奇数
 
-2 つの関数が互いを呼び合う再帰です。次の例は 0 以上の整数を前提とします。負数では停止しません。
+2 つの関数が互いを呼び合う再帰です。次の例は 0 以上の整数を前提とします。負数では停止しません。`even-number-p` の定義時点で `odd-number-p` は未定義のため、SBCL では未定義関数への警告が出る場合があります。そのため相互参照する関数は `declaim` の `ftype` で宣言しておきます。負数を渡すと停止しないことは、タイムアウト付きで実行するなど外部から確認してください。
 
 ```lisp
+(declaim (ftype (function (integer) boolean) even-number-p odd-number-p))
 (defun even-number-p (n)
   (cond ((zerop n) t)
         (t (odd-number-p (1- n)))))
@@ -204,7 +216,7 @@ Valid-ID は NIL（ID が存在しない）または整数です。
 
 ### 4.2 FiveAM（任意の依存）
 
-FiveAM は Common Lisp 用のテストフレームワークです。導入する場合は Quicklisp などで依存先を明記してください（例: `(ql:quickload :fiveam)`）。このリポジトリのテストは FiveAM に依存しません。例は `assert` のみで確認しています。
+FiveAM は Common Lisp 用のテストフレームワークです。導入する場合は先に `(ql:quickload :fiveam)` を実行し、その後にパッケージを定義してください（quickload 前に `defpackage` すると `:fiveam` パッケージがなく失敗します）。このリポジトリのテストは FiveAM に依存しません。例は `assert` のみで確認しています。なお次の例はテストパッケージ内で対象関数を定義しています。実際のコードでは、対象関数のパッケージと同じパッケージでテストを書くか、対象パッケージを参照する形に置き換えてください。
 
 ```lisp
 (defpackage :design-recipe-tests
@@ -249,7 +261,14 @@ FiveAM は Common Lisp 用のテストフレームワークです。導入する
 
 1. 数値リストの長さを返す関数を、テンプレートから導いて書いてください。
 2. `traffic-light-next` に `:blue` を渡した場合の振る舞いを、仕様とテストの両方に明記してください。
-3. `my-gcd` の事前条件を変えて、停止しない入力があるか調べてください。
+3. `my-gcd` の事前条件（0 以上の整数）を外した場合の挙動を調べ、結果を書いてください。期待結果の例は次のとおりです。
+
+   | 入力 | 結果 |
+   | --- | --- |
+   | `(my-gcd 0 5)` | 5 |
+   | `(my-gcd 12 -18)` | -6 |
+   | `(my-gcd -12 18)` | 6 |
+   | `(my-gcd 0 0)` | 0 |
 
 ## 参考資料
 
