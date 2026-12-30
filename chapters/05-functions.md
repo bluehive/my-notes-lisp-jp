@@ -1,16 +1,15 @@
 ---
 type: Chapter
 title: 関数の応用
-description: LAMBDA、関数の引数、複数値、APPLY と FUNCALL、高階関数（ドラフト）
+description: LAMBDA、関数の引数、複数値、APPLY と FUNCALL、高階関数
 tags:
   - common-lisp
   - basics
-status: draft
 ---
 
 # 第5章 関数の応用
 
-この章はドラフトです。関数を値として扱う方法と、引数の書き方、複数の値を返す仕組みを扱います。
+関数を値として扱う方法と、引数の書き方、複数の値を返す仕組みを扱います。
 
 コード例は `examples/` のファイルに分離してあり、実行結果は SBCL 2.2.9 で確認したものです。
 

@@ -1,16 +1,15 @@
 ---
 type: Chapter
 title: ローカル変数と関数
-description: LET と LET*、LABELS、スコープと束縛（ドラフト）
+description: LET と LET*、LABELS、スコープと束縛
 tags:
   - common-lisp
   - basics
-status: draft
 ---
 
 # 第4章 ローカル変数と関数
 
-この章はドラフトです。関数の中で一時的に使う変数と関数を定義する方法と、その有効範囲（スコープ）を扱います。
+関数の中で一時的に使う変数と関数を定義する方法と、その有効範囲（スコープ）を扱います。
 
 コード例は `examples/` のファイルに分離してあり、実行結果は SBCL 2.2.9 で確認したものです。
 
