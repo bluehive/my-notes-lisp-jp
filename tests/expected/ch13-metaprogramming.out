@@ -1,0 +1,6 @@
+(IF (> X 0)
+    (PRINT "positive")
+    (PRINT "non-positive"))
+positive
+2 1
+16
